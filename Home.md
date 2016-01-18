@@ -46,4 +46,7 @@ Goal : create a CameraStorageApp01.
 		6a - ionic serve     # to view in the browser
 		6b - ionic run android # to view it in the emulator
 		6c - ionic upload # to view it in ionic view app in android or IOS
+
+
+2 -> add to CameraStorageApp01 the storage features
 		  
