@@ -19,7 +19,7 @@ Goal : create a CameraStorageApp01.
 	Tutorial Article : https://blog.nraboy.com/2014/11/use-sqlite-instead-local-storage-ionic-framework/
 
 
-  1 -> create  CameraStorageApp01 with camera features
+1 -> create  CameraStorageApp01 with camera features
 
 	Name of the Directory project : ionicProjects
 		
