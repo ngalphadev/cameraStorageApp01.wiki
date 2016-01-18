@@ -3,9 +3,9 @@ Welcome to the cameraStorageApp01 wiki!
 
 Goal : create a CameraStorageApp01.
 
-	1 -> create  CameraStorageApp01 with camera features
+	1 -> create  CameraStorageApp01 with only camera features first.
 
-	2 -> add to CameraStorageApp01 the storage features
+	2 -> add to CameraStorageApp01 the storage features.
 
 
 
